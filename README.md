@@ -1,4 +1,4 @@
-Copyright (c) 2026, Mnheia <mnheia@gmail.com>
+Copyright (c) 2026, mnheia
 
 # wordpress-tools
 Small Bash utilities for WordPress backups and switching file ownership between hardened and update-capable modes.
